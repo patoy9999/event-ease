@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1736327_event_ea.user" name="x_1736327_event_ea.user">ad2e2d00831032101452e070deaad30b</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 11:18:05</sys_created_on>
+        <sys_id>212ee1c8831032101452e070deaad324</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ad2e2d00831032101452e070deaad30b</sys_name>
+        <sys_package display_value="Event Ease" source="x_1736327_event_ea">d90e6948831032101452e070deaad356</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Event Ease">d90e6948831032101452e070deaad356</sys_scope>
+        <sys_update_name>sys_embedded_help_role_212ee1c8831032101452e070deaad324</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 11:18:05</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
